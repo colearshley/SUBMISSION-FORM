@@ -1,0 +1,52 @@
+body {
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+/* Matches the dark boxes in the layout diagram */
+.box-panel {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+/* Profile image styling */
+.profile-img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 3px solid #ffffff;
+  cursor: pointer;
+}
+
+/* Next & Previous Image buttons */
+.btn-custom {
+  background-color: #111111;
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-custom:hover {
+  background-color: #333333;
+}
+
+/* Details list text */
+.details-list li {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+/* Make links stand out cleanly on the dark background */
+a {
+  color: #66b2ff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
